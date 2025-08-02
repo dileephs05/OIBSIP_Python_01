@@ -1,0 +1,24 @@
+Advanced Voice Assistant project.
+Just copy and paste this into a file named requirements.txt in your project directory.
+
+text
+speechrecognition
+pyttsx3
+wikipedia
+requests
+wolframalpha
+pyaudio
+pillow
+Notes:
+
+This installs all main dependencies for your project (GUI, speech, TTS, APIs, and image support).
+
+On Windows, if you encounter installation problems with pyaudio, you may need to install it using a pre-built wheel as discussed in previous answers.
+
+If your project is split into multiple environments (Anaconda, venv, etc.), make sure the requirements file matches the correct Python version.
+
+How to use:
+Once you have the requirements file, you can install all dependencies at once (recommended):
+
+bash
+pip install -r requirements.txt
